@@ -1,0 +1,50 @@
+\section{Experimental signatures}
+\label{sec:experiment}
+
+The simulations make three predictions that can be tested without any fitting.
+If slow interfacial charging distorts TIC, (i) the early extraction current should go through a maximum as a function of $\tpre$, (ii) the precondition current should decay on the same time scale, and (iii) both effects should disappear when the responsible interface is passivated.
+We tested these predictions on two p-i-n devices with a C$_{60}$ electron-transport layer, one non-passivated and one passivated with \TBD{passivation treatment; confirm that it acts on the perovskite/C$_{60}$ interface and that the devices are otherwise identical}, measured in the dark at prebias voltages from \SI{0.2}{} to \SI{1.0}{\volt} and 39 precondition times from \SI{1}{\milli\second} to \SI{300}{\second} (Methods).
+
+\paragraph{Precondition current.}
+In the non-passivated device the current during the prebias at \SI{0.8}{} and \SI{1.0}{\volt} stays high for the first $\sim$\SI{0.3}{\second} and then collapses, by a factor of about 10 at \SI{1.0}{\volt} and about 50 at \SI{0.8}{\volt}, before levelling off after $\sim$\SI{10}{\second} (Figure~\ref{fig:exp-prebias}a).
+At \SI{0.2}{} and \SI{0.4}{\volt} the current decays smoothly with no such step.
+In the passivated device the forward current at \SI{0.8}{} and \SI{1.0}{\volt} is one to two orders of magnitude lower and changes little with time; at \SI{1.0}{\volt} it even increases slightly (Figure~\ref{fig:exp-prebias}b).
+The collapse of the forward current in the non-passivated device is the behaviour predicted by the ion--trap dipole, which reduces injection across the perovskite/C$_{60}$ interface after the bulk field has been screened (Figure~\ref{fig:simulation}e).
+
+\paragraph{Extraction current versus precondition time.}
+The extraction current at \SI{1}{\milli\second} after the switch, $\Iims$, shows the non-monotonic dependence on $\tpre$ that mobile ions alone cannot produce (Figure~\ref{fig:exp-prebias}c).
+For the non-passivated device at \SI{1.0}{\volt} it rises from about \SI{2}{} to \SI{23}{\micro\ampere} up to $\tpre \approx \SI{50}{\milli\second}$ and then falls back to \SI{1.5}{\micro\ampere} at \SI{300}{\second}; at \SI{0.8}{\volt} the peak is at $\tpre \approx \SI{0.1}{\second}$ and the current falls from \SI{13}{} to \SI{1.3}{\micro\ampere}.
+The decrease sets in on the same time scale as the collapse of the precondition current.
+After the full \SI{300}{\second} precondition of the conventional protocol, the early current is about 15 times lower (at \SI{1.0}{\volt}) than at its maximum.
+At \SI{0.2}{} and \SI{0.4}{\volt}, presumably below the flat-band condition \TBD{measure $\Vfb$ of these devices}, $\Iims$ increases weakly and monotonically, again as in the simulations, where neither trap type produces a drop below flat band because the cations do not accumulate at the C$_{60}$ interface.
+In the passivated device $\Iims$ is nearly independent of $\tpre$ at all biases (Figure~\ref{fig:exp-prebias}d).
+
+\paragraph{Shape of the transients.}
+The full extraction transients (Figure~\ref{fig:exp-transients}) show where the charge goes.
+In the non-passivated device at \SI{0.8}{} and \SI{1.0}{\volt}, the early part of the transient (below $\sim$\SI{5}{\milli\second}) decreases for long $\tpre$, while a slow tail between \SI{10}{\milli\second} and \SI{100}{\second} grows continuously with $\tpre$, so that the curves cross near \SI{10}{\milli\second} (Figure~\ref{fig:exp-transients}c,d).
+This is the signature of intermediate-depth traps in the simulations (Figure~\ref{fig:simulation}c): charge is shifted from the early ionic plateau into a slow tail, and a window that ends at \SI{100}{\milli\second} misses it.
+The passivated device instead shows an ordered family of transients in which the tail grows smoothly with $\tpre$ and the early current barely changes (Figure~\ref{fig:exp-transients}e--h), closer to the ion-only case of Figure~\ref{fig:simulation}a.
+
+The qualitative agreement is good, but the measured effects are larger than in the simulations: the early current falls by about tenfold rather than twofold, and the precondition current by ten- to fiftyfold rather than twofold.
+The trap parameters in the model were chosen rather than fitted, and a quantitative fit, including the transport-layer capacitance limit\cite{Jiao2026} and the real device geometry, is still to be done.
+We also observed a peak of the initial extraction current near $\tpre = \SI{0.1}{\second}$ in an independent set of reference devices measured between \SIrange{5}{40}{\celsius} \TBD{decide whether to include this data set (Activation\_energy measurements) as SI}.
+
+\begin{figure}[p]
+  \centering
+  \includegraphics[width=\textwidth]{Fig2a_prebias_and_I1ms_experiment.png}
+  \caption{\textbf{Precondition current and early extraction current of non-passivated and passivated devices.}
+  (a,b)~Absolute current during a \SI{300}{\second} prebias at \SIlist{0.2;0.4;0.8;1.0}{\volt} for (a)~the non-passivated and (b)~the passivated device.
+  (c,d)~Extraction current \SI{1}{\milli\second} after the step to \SI{0}{\volt} versus precondition time $\tpre$ for the same prebias voltages (colour as in a,b).
+  Error bars: standard error over the samples averaged around \SI{1}{\milli\second}.
+  Dark, room temperature; one device per condition \TBD{device area, perovskite composition, number of devices}.}
+  \label{fig:exp-prebias}
+\end{figure}
+
+\begin{figure}[p]
+  \centering
+  \includegraphics[width=\textwidth]{Fig2b_extraction_transients_experiments.png}
+  \caption{\textbf{Extraction transients versus precondition time.}
+  Absolute current after the step to \SI{0}{\volt} for all precondition times from \SI{1}{\milli\second} to \SI{300}{\second} (colour) and prebias voltages of (a,e)~\SI{0.2}{}, (b,f)~\SI{0.4}{}, (c,g)~\SI{0.8}{} and (d,h)~\SI{1.0}{\volt}, for (a--d)~the non-passivated and (e--h)~the passivated device.
+  Samples recorded just after a change of the current range and samples below \SI{0.1}{\percent} of the active range were removed, and the data were median-filtered in logarithmic time bins (25 per decade).}
+  \label{fig:exp-transients}
+\end{figure}

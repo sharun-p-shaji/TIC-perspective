@@ -1,0 +1,31 @@
+\section{Introduction}
+
+% ---- Author's original opening paragraph (kept verbatim; see notes/outline.md for a suggested typo fix) ----
+Perovskite solar cells stand on the threshold of commercialization, yet operational
+stability remains their defining bottleneck. Because interfacial ion accumulation drives
+degradation, accurately quantifying mobile ion densities is essential and transient ion
+current, or bias-assisted charge extraction (BACE), has become a standard tool for
+the job. Conventional protocols apply prolonged preconditioning biases to drive ion
+migration to completion before recording the current decay at 0~V, at the current
+goes to the baseline over hundreds of milliseconds. Yet this approach harbors a critical
+blind spot: concurrent electronic processes can distort the transient signal. Combining
+simulations and experiments, we show that interfacial charging and trap filling alter
+ionic relaxation dynamics, systematically underestimating both the transient ionic
+current and the resulting mobile ion density.
+% ---- end of author's paragraph ----
+
+The link between mobile ions and stability is now well documented.
+Ion-induced screening of the internal electric field has been identified as a dominant contributor to the loss of efficiency during operational ageing, with the mobile ion density increasing as devices degrade\cite{Thiesbrummel2024}.
+Fast-hysteresis measurements that freeze the ions quantify the corresponding ``ionic'' efficiency loss\cite{LeCorre2022}, and recent reviews summarise the chemical origins of ion migration and the strategies to suppress it\cite{Thiesbrummel2026review}.
+All of these approaches need a reliable number for the mobile ion density, and TIC is the most direct way to obtain one\cite{Bertoluzzi2020}.
+
+The interpretation of TIC has recently become more careful.
+The extracted charge is bounded by the capacitance of the transport layers, so that high ion densities cannot be resolved\cite{Jiao2026,Schmidt2025}, and the initial current and its decay are governed by the ionic conductivity rather than by the density alone\cite{Diethelm2025}.
+Time- and frequency-domain techniques have been reconciled with drift-diffusion models\cite{Schmidt2024,Futscher2019,OKane2017}.
+These studies refine how the extracted charge is converted into an ion density.
+They do not question the premise on which the measurement rests: that once the ions have reached steady state under the precondition bias, the charge extracted at \SI{0}{\volt} is purely ionic and independent of how long the bias was applied.
+
+In this Perspective we examine that premise directly by varying the precondition time $\tpre$ over six orders of magnitude.
+We first recall the assumptions behind the standard analysis (Section~\ref{sec:standard}).
+We then use drift-diffusion simulations to show which processes can make the TIC signal non-monotonic in $\tpre$ (Section~\ref{sec:simulation}) and compare them with measurements on non-passivated and passivated devices (Section~\ref{sec:experiment}).
+Finally, we discuss what this means for reported mobile ion densities (Section~\ref{sec:consequences}) and propose a measurement protocol that exploits, rather than hides, the time dependence (Section~\ref{sec:recommendations}).

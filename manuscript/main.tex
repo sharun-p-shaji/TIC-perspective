@@ -1,0 +1,60 @@
+% Perspective: time dependence of the transient ion current (TIC / BACE)
+% Build: `make` in the repository root (latexmk), or `latexmk -pdf main.tex` in this folder.
+% Writing convention: one sentence per line, so that git diffs and reviews stay readable.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage[separate-uncertainty=true,per-mode=symbol]{siunitx}
+\usepackage[version=4]{mhchem}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{xcolor}
+\usepackage[numbers,sort&compress,super]{natbib}
+\usepackage{lineno}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\graphicspath{{../figures/}}
+\linenumbers
+
+% ---------------------------------------------------------------- macros
+% \TBD{...} marks information that still has to be filled in (shown in red).
+\newcommand{\TBD}[1]{\textcolor{red}{[TBD: #1]}}
+\newcommand{\tpre}{t_\mathrm{pre}}
+\newcommand{\Vpre}{V_\mathrm{pre}}
+\newcommand{\Vfb}{V_\mathrm{FB}}
+\newcommand{\Vbi}{V_\mathrm{bi}}
+\newcommand{\Nion}{N_\mathrm{ion}}
+\newcommand{\Napp}{N_\mathrm{app}}
+\newcommand{\muion}{\mu_\mathrm{ion}}
+\newcommand{\Jpre}{J_\mathrm{pre}}
+\newcommand{\Iims}{I_\mathrm{1\,ms}}
+
+\title{\textbf{Longer Is Not Safer:\\Interfacial Charging and Trap Filling Distort\\Transient Ion Current Measurements of Mobile Ions\\in Perovskite Solar Cells}}
+\author{Sharun Parayil Shaji,\textsuperscript{1,2} \TBD{co-authors and order} and Wolfgang Tress\textsuperscript{1,*}\\[4pt]
+\small \textsuperscript{1}Institute of Computational Physics, ZHAW, Winterthur, Switzerland\\
+\small \textsuperscript{2}University of Zurich, Zurich, Switzerland \TBD{department}\\
+\small \textsuperscript{*}Corresponding author \TBD{e-mail}}
+\date{Draft, \today}
+
+\begin{document}
+\maketitle
+
+\input{sections/00_abstract}
+\input{sections/01_introduction}
+\input{sections/02_standard_picture}
+\input{sections/03_simulation}
+\input{sections/04_experiment}
+\input{sections/05_consequences}
+\input{sections/06_recommendations}
+\input{sections/07_outlook}
+\input{sections/08_methods}
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+
+\end{document}

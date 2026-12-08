@@ -1,0 +1,31 @@
+\section{Turning the time dependence into a diagnostic}
+\label{sec:recommendations}
+
+The precondition-time dependence is not a nuisance to be removed by waiting longer.
+It carries information on interfacial charging that a single long precondition hides.
+We suggest the following practice.
+
+\begin{enumerate}
+  \item \textbf{Measure a $\tpre$ series, not a single point.}
+  Sweep $\tpre$ logarithmically from well below to well above the ionic time scale (e.g.\ \SI{1}{\milli\second} to \SI{300}{\second}, at least five points per decade).
+  A monotonic rise to a plateau is consistent with ions alone; a maximum followed by a decrease indicates slow interfacial charging.
+  Report the mobile ion density from the maximum and from the long-$\tpre$ value, and state which is used.
+  \item \textbf{Record the precondition current.}
+  The current during the prebias is available in every TIC measurement at no cost.
+  A decrease after the ionic screening time is a direct, model-independent sign of interfacial charging that reduces injection.
+  \item \textbf{Place $\Vpre$ relative to the flat-band voltage.}
+  In our simulations the trap-induced loss appears only above flat band, where ions accumulate at the transport-layer interface.
+  A $\Vpre$ series that crosses $\Vfb$ separates ionic screening from interfacial charging and should accompany the $\tpre$ series.
+  \item \textbf{Report and vary the integration window.}
+  Give $Q$ for at least two window lengths, or the full transient.
+  A charge that keeps growing with the window, or a slow tail that grows with $\tpre$, points to trap emission.
+  \item \textbf{Control the measurement history.}
+  Randomise or reverse the order of $\tpre$ values, insert rest periods at \SI{0}{\volt} or under illumination, and repeat a reference $\tpre$ at the end of the series.
+  \item \textbf{Use temperature to separate processes.}
+  Arrhenius analysis at several $\tpre$ separates ionic transport, whose activation energy is recovered at long $\tpre$ from the initial current, from trap emission, whose activation energy reflects the trap depth and capture barrier.
+  \item \textbf{Compare interface variants.}
+  Passivated and non-passivated devices, or devices with different transport-layer thickness\cite{Jiao2026}, are the most direct control.
+  Where passivation removes the $\tpre$ dependence, the loss in the reference device is interfacial and not ionic.
+  \item \textbf{Check with drift-diffusion including interfacial traps.}
+  Interpret TIC with models that include slow interfacial traps in addition to mobile ions, and test whether a model with ions alone can reproduce the measured $\tpre$ dependence before converting $Q$ into $\Nion$.
+\end{enumerate}

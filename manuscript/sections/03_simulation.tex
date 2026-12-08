@@ -1,0 +1,52 @@
+\section{What drift-diffusion simulations predict}
+\label{sec:simulation}
+
+To see which processes can make TIC depend on $\tpre$, we simulated the full protocol (steady state at \SI{0}{\volt}, $\Vpre = \SI{1.2}{\volt}$ for $\tpre$ between \SI{1}{\micro\second} and \SI{10}{\second}, then \SI{0}{\volt}) for a p-i-n stack (ITO/\allowbreak PTAA/\allowbreak CsFAPb(I,Br)$_3$/\allowbreak C$_{60}$/\allowbreak BCP/\allowbreak Cu) with one mobile ionic species and an equal density of immobile counter-charge (Methods).
+Figure~\ref{fig:simulation} summarises the main result.
+
+\paragraph{Mobile ions alone give a monotonic rise.}
+Without interfacial traps (Figure~\ref{fig:simulation}a), the extraction transients form an ordered family: the longer the precondition, the more ions have moved and the larger the initial ionic current.
+Both the initial current and the extracted charge rise with $\tpre$ and saturate once the bulk field is screened (Figure~\ref{fig:simulation}f,g, blue).
+We could not obtain any other behaviour from mobile ions alone.
+Varying ion mobility (\SIrange{1e-11}{1e-8}{\centi\metre\squared\per\volt\per\second}) and density (\SIrange{1e16}{1e18}{\per\centi\metre\cubed}), the sign of the mobile species, two mobile species with different mobilities, $\Vpre$, the interfacial recombination velocity at either interface and the maximum ion density changed the amplitude and the time of the rise, but in no case did $Q$ decrease after its maximum by more than \SI{0.01}{\percent}.
+A second, slower ionic species adds a second step to the rise rather than a drop, because under forward bias both species screen the bulk field in the same direction.
+The rise time scales approximately as $1/(\muion \Nion^{0.64})$, between the dielectric relaxation time of Eq.~\eqref{eq:tau} and the charging time of the ionic double layers.
+
+\paragraph{Slow interfacial traps turn the rise into a peak and a drop.}
+Adding electron and hole traps at the perovskite/C$_{60}$ interface (\SI{1e12}{\per\centi\metre\squared}, capture coefficient \SI{1e-17}{\centi\metre\cubed\per\second}) changes the picture qualitatively (Figure~\ref{fig:simulation}b--d).
+The initial ionic current and the charge extracted within \SI{100}{\milli\second} now peak at $\tpre \approx \SI{0.1}{\second}$ and then fall (Figure~\ref{fig:simulation}f,g).
+For deep traps (\SI{0.8}{\electronvolt} below the perovskite conduction band) the charge within the window drops from \SI{1.68}{} to \SI{0.79}{\milli\coulomb\per\centi\metre\cubed} between $\tpre = \SI{0.1}{\second}$ and \SI{10}{\second}, i.e.\ \SI{42}{\percent} below the trap-free value of \SI{1.35}{\milli\coulomb\per\centi\metre\cubed}.
+The same traps placed at the PTAA interface have no effect, and traps without mobile ions give only a small monotonic decrease and no peak.
+A peak followed by a drop therefore requires both ingredients: the ions set the position of the peak and the traps set the drop.
+Consistent with this, the peak moves from \SI{0.63}{} to \SI{0.10}{\second} when $\muion$ increases from \SI{1e-9}{} to \SI{1e-8}{\centi\metre\squared\per\volt\per\second}, while it stays at \SIrange{0.10}{0.16}{\second} for $\Vpre$ between \SI{0.8}{} and \SI{1.4}{\volt}.
+The traps must also be slower than the ions: with a hundred-fold faster capture the traps charge during the ionic rise itself and the drop is largely suppressed.
+
+\paragraph{Mechanism: an ion--trap dipole at the electron-transport interface.}
+Charge accounting shows that the missing charge is neither recombined during extraction nor released later; it remains trapped.
+During the precondition, cations accumulate on the C$_{60}$ side and screen the bulk field within $\sim$\SI{0.1}{\second}.
+Only once the field is screened does the electron density near the interface become large enough for the traps to capture electrons, so that the net trap charge changes from $+78$ to \SI{-68}{\nano\coulomb\per\centi\metre\squared} over the following seconds.
+The ions follow this negative sheet and accumulate further ($+22$ to \SI{+72}{\nano\coulomb\per\centi\metre\squared} within \SI{100}{\nano\metre} of the interface), forming an interfacial dipole while the bulk field stays screened.
+The field just inside the perovskite at the C$_{60}$ interface reverses (from \SI{-16}{} to \SI{+27}{\kilo\volt\per\centi\metre}) and part of the applied voltage moves from the C$_{60}$ layer into the perovskite interface region.
+Injection across this interface falls, so less electronic charge is stored in the device and less ionic charge is driven back at \SI{0}{\volt}.
+The same process leaves a fingerprint during the precondition itself: the precondition current $\Jpre$ rises as the ions screen the field, peaks near \SI{0.1}{\second} and then decays (Figure~\ref{fig:simulation}e), and a true steady state is reached only after $\sim$\SI{300}{\second}, compared with $\sim$\SI{1}{\second} for ions alone.
+In a TIC experiment the slow drop of $Q$ is thus the ionic response to slow interfacial electronic charging, and an apparently slow ``ionic'' component can be set by the trap charging rate rather than by the ion mobility.
+
+\paragraph{Shallow traps move charge to late times.}
+The trap depth decides where the charge goes (Figure~\ref{fig:simulation}b--d,h).
+Deep traps (\SI{0.8}{\electronvolt}) hold the captured electrons for much longer than the extraction, so the charge is simply missing.
+Traps at \SIrange{0.2}{0.3}{\electronvolt} release them during extraction, producing a shoulder (\SI{0.2}{\electronvolt}) or a slow tail extending to $\sim$\SI{100}{\second} (\SI{0.3}{\electronvolt}) whose amplitude grows with $\tpre$.
+Within a fixed \SI{100}{\milli\second} window these devices still show a peak and a drop (Figure~\ref{fig:simulation}g), although the total extracted charge keeps rising (Figure~\ref{fig:simulation}h).
+Traps that are already occupied in equilibrium (close to the valence band) or that are so shallow that they empty within milliseconds do not produce a drop.
+Only levels that are empty at equilibrium and slow to empty during extraction---about \SIrange{0.3}{0.8}{\electronvolt} below the conduction band in our model---distort the measurement in this way.
+
+\begin{figure}[p]
+  \centering
+  \includegraphics[width=\textwidth]{fig1_transients_simulation.png}
+  \caption{\textbf{Simulated TIC with and without slow interfacial traps.}
+  (a--d)~Extraction current density $-J_\mathrm{ext}$ after the switch from $\Vpre = \SI{1.2}{\volt}$ to \SI{0}{\volt} for $\tpre$ from \SI{1}{\milli\second} to \SI{10}{\second} (colour), (a)~without traps and with traps at the perovskite/C$_{60}$ interface that are (b)~shallow (\SI{0.2}{\electronvolt}), (c)~intermediate (\SI{0.3}{\electronvolt}) and (d)~deep (\SI{0.8}{\electronvolt}) below the perovskite conduction band.
+  Grey band: window used for the initial ionic current; dotted line: end of the \SI{100}{\milli\second} measurement window.
+  (e)~Current density during the precondition, $\Jpre$.
+  (f)~Initial ionic current (mean of $-J_\mathrm{ext}$ over \SIrange{64}{330}{\micro\second}), (g)~charge per perovskite volume extracted within \SI{100}{\milli\second} and (h)~charge extracted between \SI{100}{\milli\second} and \SI{1000}{\second}, all versus $\tpre$.
+  Mobile cations, $\Nion = \SI{1e17}{\per\centi\metre\cubed}$, $\muion = \SI{1e-8}{\centi\metre\squared\per\volt\per\second}$; traps \SI{1e12}{\per\centi\metre\squared}, \SI{1e-17}{\centi\metre\cubed\per\second}.}
+  \label{fig:simulation}
+\end{figure}
