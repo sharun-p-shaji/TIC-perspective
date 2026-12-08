@@ -9,18 +9,18 @@ The mobile ion density is estimated from the extracted charge per area $Q$ as
   \Nion \approx \frac{Q}{q\, f_d\, d}, \qquad Q = \int_{0}^{t_\mathrm{win}} \left[ J(t) - J_\mathrm{disp}(t) \right] \mathrm{d}t ,
   \label{eq:Nion}
 \end{equation}
-where $q$ is the elementary charge, $d$ the perovskite thickness, $J_\mathrm{disp}$ the fast geometric (electronic) displacement current, $t_\mathrm{win}$ the integration window and $f_d \le 1$ a factor that accounts for the incomplete displacement of the ions across the layer\cite{Bertoluzzi2020,Jiao2026}.
-The initial ionic current is set by the ionic conductivity and the bulk field just after the switch, $J_\mathrm{init} \approx \sigma_\mathrm{ion} E_\mathrm{bulk}$, and the decay time scales with the ionic dielectric relaxation time\cite{Diethelm2025}
+where $q$ is the elementary charge, $d$ the perovskite thickness, $J_\mathrm{disp}$ the fast geometric (electronic) displacement current, $t_\mathrm{win}$ the integration window and $f_d \le 1$ a factor that accounts for the incomplete displacement of the ions across the layer~\TBD{cite}.
+The initial ionic current is set by the ionic conductivity and the bulk field just after the switch, $J_\mathrm{init} \approx \sigma_\mathrm{ion} E_\mathrm{bulk}$, and the decay time scales with the ionic dielectric relaxation time~\TBD{cite}
 \begin{equation}
   \tau_\mathrm{ion} = \frac{\varepsilon_0 \varepsilon_r}{q\, \muion\, \Nion} .
   \label{eq:tau}
 \end{equation}
-For typical values ($\varepsilon_r = 20$, $\muion = \SI{1e-9}{\centi\metre\squared\per\volt\per\second}$, $\Nion = \SI{1e17}{\per\centi\metre\cubed}$) $\tau_\mathrm{ion}$ is about \SI{0.1}{\second}, so that a precondition of tens to hundreds of seconds appears more than sufficient; \SI{300}{\second} is a common choice\cite{Jiao2026}.
+For typical values ($\varepsilon_r = 20$, $\muion = \SI{1e-9}{\centi\metre\squared\per\volt\per\second}$, $\Nion = \SI{1e17}{\per\centi\metre\cubed}$) $\tau_\mathrm{ion}$ is about \SI{0.1}{\second}, so that a precondition of tens to hundreds of seconds appears more than sufficient; \SI{300}{\second} is a common choice~\TBD{cite}.
 
 Three assumptions are implicit in this analysis.
 (i) The charge extracted at \SI{0}{\volt} is ionic, apart from a fast electronic part that can be separated in time.
 (ii) The ionic state reached at the end of the precondition is a steady state of the ions alone, so that prolonging $\tpre$ cannot change $Q$.
 (iii) Nothing else in the device evolves on the time scale of the precondition.
-The known corrections---the transport-layer capacitance limit\cite{Jiao2026,Schmidt2025} and the conductivity dependence of the decay\cite{Diethelm2025}---all keep these assumptions.
-Interfacial charge that forms and relaxes on millisecond-to-second time scales, as observed directly by Kelvin probe force microscopy\cite{Weber2018}, and traps at the perovskite/transport-layer interfaces\cite{Jiao2026} violate assumptions (ii) and (iii).
+The known corrections---the transport-layer capacitance limit~\TBD{cite} and the conductivity dependence of the decay~\TBD{cite}---all keep these assumptions.
+Interfacial charge that forms and relaxes on millisecond-to-second time scales, as observed directly by Kelvin probe force microscopy~\TBD{cite}, and traps at the perovskite/transport-layer interfaces~\TBD{cite} violate assumptions (ii) and (iii).
 The precondition time is the natural experimental handle to test them.

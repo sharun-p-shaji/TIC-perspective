@@ -16,7 +16,6 @@ So a long precondition reads out a trap-charged state and underestimates the tra
 manuscript/
   main.tex              preamble, title, \input of sections
   sections/             one file per section (00_abstract ... 08_methods)
-  references.bib        verified references (DOIs checked 2026-12-08)
 figures/
   fig1_transients_simulation.png              Fig. 1, Setfos simulations (transient_paper_figure.py)
   Fig2a_prebias_and_I1ms_experiment.png       Fig. 2, precondition current and I(1 ms) vs t_pre
@@ -34,11 +33,11 @@ notes/
 make            # latexmk -pdf, output: manuscript/main.pdf
 make clean
 ```
-Requires a TeX distribution with `latexmk`, `siunitx`, `natbib`, `mhchem`, `lineno`.
+Requires a TeX distribution with `latexmk`, `siunitx`, `mhchem`, `lineno`.
 
 ## Conventions
 - One sentence per line in the `.tex` files, so diffs show sentence-level changes.
-- `\TBD{...}` marks missing information; it prints in red. `grep -rn TBD manuscript/` lists all of them.
+- `\TBD{...}` marks missing information; it prints in red. `\TBD{cite}` marks where a reference is needed (citations are added later). `grep -rn TBD manuscript/` lists all of them.
 - Figures are copied PNGs for now; replace with the vector PDFs from the source folders before submission (see `notes/sources.md`).
 - Your own opening paragraph of the introduction is kept verbatim between comment markers in `sections/01_introduction.tex`.
 

@@ -25,4 +25,4 @@
 - Replace PNG figures with vector PDFs; currents in A should become current densities (need area).
 - Possibly add a schematic (Fig. 0/TOC): ion accumulation + trap charging at C60, dipole, injection barrier.
 - Target journal and template (generic article class for now; e.g. ACS Energy Letters Perspective, Joule Perspective).
-- Bib: add volume/pages for Schmidt & Ehrler 2025; verify long author lists (Thiesbrummel 2024, O'Kane 2017).
+- Citations: removed for now; every place that needs one is marked \TBD{cite}. Add together later.
