@@ -12,8 +12,8 @@ Varying ion mobility (\SIrange{1e-11}{1e-8}{\centi\metre\squared\per\volt\per\se
 A second, slower ionic species adds a second step to the rise rather than a drop, because under forward bias both species screen the bulk field in the same direction.
 The rise time scales approximately as $1/(\muion \Nion^{0.64})$, between the dielectric relaxation time of Eq.~\eqref{eq:tau} and the charging time of the ionic double layers.
 
-\paragraph{Slow interfacial traps turn the rise into a peak and a drop.}
-Adding electron and hole traps at the perovskite/C$_{60}$ interface (\SI{1e12}{\per\centi\metre\squared}, capture coefficient \SI{1e-17}{\centi\metre\cubed\per\second}) changes the picture qualitatively (Figure~\ref{fig:simulation}b--d).
+\paragraph{Slow interfacial charging turns the rise into a peak and a drop.}
+As a minimal model of a slow interfacial charge store, we add electron and hole traps at the perovskite/C$_{60}$ interface (\SI{1e12}{\per\centi\metre\squared}, capture coefficient \SI{1e-17}{\centi\metre\cubed\per\second}) changes the picture qualitatively (Figure~\ref{fig:simulation}b--d).
 The initial ionic current and the charge extracted within \SI{100}{\milli\second} now peak at $\tpre \approx \SI{0.1}{\second}$ and then fall (Figure~\ref{fig:simulation}f,g).
 For deep traps (\SI{0.8}{\electronvolt} below the perovskite conduction band) the charge within the window drops from \SI{1.68}{} to \SI{0.79}{\milli\coulomb\per\centi\metre\cubed} between $\tpre = \SI{0.1}{\second}$ and \SI{10}{\second}, i.e.\ \SI{42}{\percent} below the trap-free value of \SI{1.35}{\milli\coulomb\per\centi\metre\cubed}.
 The same traps placed at the PTAA interface have no effect, and traps without mobile ions give only a small monotonic decrease and no peak.
@@ -21,7 +21,7 @@ A peak followed by a drop therefore requires both ingredients: the ions set the 
 Consistent with this, the peak moves from \SI{0.63}{} to \SI{0.10}{\second} when $\muion$ increases from \SI{1e-9}{} to \SI{1e-8}{\centi\metre\squared\per\volt\per\second}, while it stays at \SIrange{0.10}{0.16}{\second} for $\Vpre$ between \SI{0.8}{} and \SI{1.4}{\volt}.
 The traps must also be slower than the ions: with a hundred-fold faster capture the traps charge during the ionic rise itself and the drop is largely suppressed.
 
-\paragraph{Mechanism: an ion--trap dipole at the electron-transport interface.}
+\paragraph{Mechanism in the trap model: an ion--trap dipole at the electron-transport interface.}
 Charge accounting shows that the missing charge is neither recombined during extraction nor released later; it remains trapped.
 During the precondition, cations accumulate on the C$_{60}$ side and screen the bulk field within $\sim$\SI{0.1}{\second}.
 Only once the field is screened does the electron density near the interface become large enough for the traps to capture electrons, so that the net trap charge changes from $+78$ to \SI{-68}{\nano\coulomb\per\centi\metre\squared} over the following seconds.
@@ -38,6 +38,20 @@ Traps at \SIrange{0.2}{0.3}{\electronvolt} release them during extraction, produ
 Within a fixed \SI{100}{\milli\second} window these devices still show a peak and a drop (Figure~\ref{fig:simulation}g), although the total extracted charge keeps rising (Figure~\ref{fig:simulation}h).
 Traps that are already occupied in equilibrium (close to the valence band) or that are so shallow that they empty within milliseconds do not produce a drop.
 Only levels that are empty at equilibrium and slow to empty during extraction---about \SIrange{0.3}{0.8}{\electronvolt} below the conduction band in our model---distort the measurement in this way.
+
+\paragraph{What the model requires, and what it does not decide.}
+Interfacial traps are the simplest way to put a slow charge store into a drift-diffusion model, but the simulations do not show that traps are the cause.
+What they do show is a set of conditions that any explanation has to meet.
+(i)~The process must be slower than the ionic screening of the bulk field; if it is as fast as the ions, the peak disappears.
+(ii)~It must be switched on by the ions accumulated at the interface, so that it appears only above flat band; below flat band we find no loss even after \SI{600}{\second}, with ten-fold more traps or hundred-fold faster capture.
+(iii)~It must store charge that is not returned during the extraction (or is returned only slowly, which gives the tail).
+(iv)~It must act on injection across the interface, so that the precondition current collapses.
+Other processes could meet these conditions.
+Ions that move into the C$_{60}$ and are held there, for example compensated by electrons as in a battery electrode~\TBD{cite}, would remove ionic charge from the extraction in the same way.
+Mobility alone is not enough: in simulations in which ions can drift freely into and out of the C$_{60}$, they return during extraction and the extracted charge only increases (from \SI{67.5}{} to \SI{138}{\nano\coulomb\per\centi\metre\squared} at $\tpre = \SI{10}{\second}$), without a peak.
+A self-assembled monolayer or another interlayer whose dipole reorients slowly under bias~\TBD{cite} would change how the applied voltage divides across the interface and could likewise reduce injection; this is not included in our model.
+Electrochemical reactions at the contacts~\TBD{cite} are a further possibility.
+We therefore use ``slow interfacial charging'' for the observed phenomenon and ``traps'' only for the model that reproduces it.
 
 \begin{figure}[p]
   \centering

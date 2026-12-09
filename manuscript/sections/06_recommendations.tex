@@ -14,16 +14,16 @@ We suggest the following practice.
   The current during the prebias is available in every TIC measurement at no cost.
   A decrease after the ionic screening time is a direct, model-independent sign of interfacial charging that reduces injection.
   \item \textbf{Place $\Vpre$ relative to the flat-band voltage.}
-  In our simulations the trap-induced loss appears only above flat band, where ions accumulate at the transport-layer interface.
+  In our simulations the loss from slow interfacial charging appears only above flat band, where ions accumulate at the transport-layer interface.
   A $\Vpre$ series that crosses $\Vfb$ separates ionic screening from interfacial charging and should accompany the $\tpre$ series.
   \item \textbf{Report and vary the integration window.}
   Give $Q$ for at least two window lengths, or the full transient.
-  A charge that keeps growing with the window, or a slow tail that grows with $\tpre$, points to trap emission.
+  A charge that keeps growing with the window, or a slow tail that grows with $\tpre$, points to slow release of interfacial charge.
   \item \textbf{Control the measurement history.}
   Randomise or reverse the order of $\tpre$ values, insert rest periods at \SI{0}{\volt} or under illumination, and repeat a reference $\tpre$ at the end of the series.
   \item \textbf{Use temperature to separate processes.}
-  Arrhenius analysis at several $\tpre$ separates ionic transport, whose activation energy is recovered at long $\tpre$ from the initial current, from trap emission, whose activation energy reflects the trap depth and capture barrier.
+  Arrhenius analysis at several $\tpre$ separates ionic transport, whose activation energy is recovered at long $\tpre$ from the initial current, from the release of interfacial charge, whose activation energy reflects its own barrier (for traps, the trap depth plus any capture barrier).
 
-  \item \textbf{Check with drift-diffusion including interfacial traps.}
-  Interpret TIC with models that include slow interfacial traps in addition to mobile ions, and test whether a model with ions alone can reproduce the measured $\tpre$ dependence before converting $Q$ into $\Nion$.
+  \item \textbf{Check with drift-diffusion including slow interfacial charging.}
+  Interpret TIC with models that include a slow interfacial charge store (for example interfacial traps) in addition to mobile ions, and test whether a model with ions alone can reproduce the measured $\tpre$ dependence before converting $Q$ into $\Nion$.
 \end{enumerate}

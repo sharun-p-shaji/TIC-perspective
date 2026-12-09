@@ -9,7 +9,7 @@ We tested these predictions on two p-i-n devices with a C$_{60}$ electron-transp
 In the non-passivated device the current during the prebias at \SI{0.8}{} and \SI{1.0}{\volt} stays high for the first $\sim$\SI{0.3}{\second} and then collapses, by a factor of about 10 at \SI{1.0}{\volt} and about 50 at \SI{0.8}{\volt}, before levelling off after $\sim$\SI{10}{\second} (Figure~\ref{fig:exp-prebias}a).
 At \SI{0.2}{} and \SI{0.4}{\volt} the current decays smoothly with no such step.
 In the passivated device the forward current at \SI{0.8}{} and \SI{1.0}{\volt} is one to two orders of magnitude lower and changes little with time; at \SI{1.0}{\volt} it even increases slightly (Figure~\ref{fig:exp-prebias}b).
-The collapse of the forward current in the non-passivated device is the behaviour predicted by the ion--trap dipole, which reduces injection across the perovskite/C$_{60}$ interface after the bulk field has been screened (Figure~\ref{fig:simulation}e).
+The collapse of the forward current in the non-passivated device is the behaviour predicted for slow interfacial charging, which reduces injection across the perovskite/C$_{60}$ interface after the bulk field has been screened (Figure~\ref{fig:simulation}e).
 
 \paragraph{Extraction current versus precondition time.}
 The extraction current at \SI{1}{\milli\second} after the switch, $\Iims$, shows the non-monotonic dependence on $\tpre$ that mobile ions alone cannot produce (Figure~\ref{fig:exp-prebias}c).
@@ -22,7 +22,7 @@ In the passivated device $\Iims$ is nearly independent of $\tpre$ at all biases 
 \paragraph{Shape of the transients.}
 The full extraction transients (Figure~\ref{fig:exp-transients}) show where the charge goes.
 In the non-passivated device at \SI{0.8}{} and \SI{1.0}{\volt}, the early part of the transient (below $\sim$\SI{5}{\milli\second}) decreases for long $\tpre$, while a slow tail between \SI{10}{\milli\second} and \SI{100}{\second} grows continuously with $\tpre$, so that the curves cross near \SI{10}{\milli\second} (Figure~\ref{fig:exp-transients}c,d).
-This is the signature of intermediate-depth traps in the simulations (Figure~\ref{fig:simulation}c): charge is shifted from the early ionic plateau into a slow tail, and a window that ends at \SI{100}{\milli\second} misses it.
+The simulations give the same signature for intermediate-depth traps (Figure~\ref{fig:simulation}c), and it is expected for any interfacial charge store that releases its charge slowly: charge is shifted from the early ionic plateau into a slow tail, and a window that ends at \SI{100}{\milli\second} misses it.
 The passivated device instead shows an ordered family of transients in which the tail grows smoothly with $\tpre$ and the early current barely changes (Figure~\ref{fig:exp-transients}e--h), closer to the ion-only case of Figure~\ref{fig:simulation}a.
 
 The qualitative agreement is good, but the measured effects are larger than in the simulations: the early current falls by about tenfold rather than twofold, and the precondition current by ten- to fiftyfold rather than twofold.

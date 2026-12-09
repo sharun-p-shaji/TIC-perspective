@@ -1,7 +1,7 @@
 \section{Consequences for reported mobile ion densities}
 \label{sec:consequences}
 
-\paragraph{A long precondition reads out a trap-charged state.}
+\paragraph{A long precondition reads out an interfacially charged state.}
 The conventional protocol is designed to measure at long $\tpre$, where the signal is assumed to have saturated.
 If slow interfacial charging is present, this is exactly where the signal is most strongly reduced.
 In our simulations of a device with $\Nion = \SI{1e17}{\per\centi\metre\cubed}$, the apparent density obtained from Eq.~\eqref{eq:Nion} with $f_d = 1$ is already only \SI{5.9}{\percent} of the true value without traps, because the C$_{60}$ capacitance limits how much ionic charge can be displaced~\TBD{cite}.
@@ -9,12 +9,12 @@ With slow traps at the C$_{60}$ interface it reaches \SI{7.7}{\percent} at $\tpr
 For ion densities from \SI{1e16}{} to \SI{1e18}{\per\centi\metre\cubed} the long-precondition value is a factor of 3 to 5 below the trap-free one.
 Experimentally, the early extraction current of the non-passivated device after \SI{300}{\second} is more than an order of magnitude below its maximum (Figure~\ref{fig:exp-prebias}c).
 Because the initial current is used to obtain the ionic conductivity~\TBD{cite}, the conductivity, and any mobility derived from it, is underestimated by a similar factor.
-The error is not random: it is larger in devices with more interfacial traps, so comparisons between devices or before and after ageing can be biased in a direction that correlates with interface quality.
+The error is not random: it is larger in devices with stronger slow interfacial charging, so comparisons between devices or before and after ageing can be biased in a direction that correlates with interface quality.
 
 \paragraph{The integration window becomes part of the result.}
-When intermediate-depth traps release their charge slowly, the extracted charge depends on where the integration stops.
+When the interfacial charge is released slowly (intermediate-depth traps in our model), the extracted charge depends on where the integration stops.
 A \SI{100}{\milli\second} window, often chosen because the signal is close to the noise floor afterwards, then shows a peak and a drop in $\tpre$ even though the total charge keeps growing (Figure~\ref{fig:simulation}g,h).
-Conversely, a long window collects trap emission that is not ionic and overestimates the ion density.
+Conversely, a long window collects interfacial charge that is not ionic and overestimates the ion density.
 Both cases violate assumption (i) of Section~\ref{sec:standard}.
 A charge that depends on the window length, or a tail that grows with $\tpre$ long after the ions should have saturated, is a warning sign.
 
@@ -22,10 +22,10 @@ A charge that depends on the window length, or a tail that grows with $\tpre$ lo
 Temperature-dependent TIC is used to extract the activation energy of ion migration.
 Even for a single ionic species with a fixed activation energy of \SI{0.4}{\electronvolt}, our simulations give apparent activation energies of the initial current that fall from about \SI{0.67}{} to \SI{0.41}{\electronvolt} as $\tpre$ increases, because at short $\tpre$ both the number of displaced ions and their current scale with the mobility.
 The activation energy of the extracted charge falls from about \SI{0.4}{} to almost zero, because the saturated charge is nearly temperature-independent.
-Shallow traps add a contribution whose activation energy is the trap depth plus any capture barrier, not the ionic barrier.
+In the trap model, shallow traps add a contribution whose activation energy is the trap depth plus any capture barrier, not the ionic barrier.
 An activation energy measured at a single $\tpre$ can therefore be dominated by either process.
 
 \paragraph{Measurement history matters.}
-Deep traps that charge during a long precondition remain charged after extraction in our simulations, where every point starts from equilibrium.
+Interfacial charge built up during a long precondition remains after extraction in our simulations with deep traps, where every point starts from equilibrium.
 In an experiment in which $\tpre$ values are measured in sequence, a long precondition can leave the interface charged for the next measurement.
 The order of the $\tpre$ sweep and the rest time between points then become hidden parameters that should be reported and varied.
