@@ -7,3 +7,4 @@
 | simulation numbers | Setfos folder `results/README.md` and `BACE_DD_study_report.docx` (the Claude Code "TIC time dependence" study) |
 | experiment numbers | claude.ai chat "Transient current plots with passivation" and the figures above |
 | introduction, first paragraph | written by Sharun, kept verbatim |
+| figures/FigS1a_C447_SEM_depth_time_map.png, figures/FigS1b_C447_SEM_depth_profiles.png | `OneDrive - ZHAW\Experiments\BACE_traps_invistigation\real_runs\FIB 16.11.2026 C447\sem_analysis\depth_profiles.py` (C447, 1.2 V for 100 s; glass-referenced contrast, 7 blocks along the cut). Candidate SI figure. |

@@ -26,3 +26,10 @@
 - Possibly add a schematic (Fig. 0/TOC): ion accumulation + trap charging at C60, dipole, injection barrier.
 - Target journal and template (generic article class for now; e.g. ACS Energy Letters Perspective, Joule Perspective).
 - Citations: removed for now; every place that needs one is marked \TBD{cite}. Add together later.
+
+## SEM cross-section under bias (SI only, not a focus)
+- C447, 1.2 V / 100 s. Perovskite bulk follows bias promptly (-34 % -> -33 % during bias, -3 to -4 % after).
+- ITO/contact region: recovers ~10 points during bias (-35 -> -25 %), then +10 % after switch-off, growing to +20 % over 150 s while current is at baseline.
+- Beam-only baseline (first 75 s): bulk and ITO interior change <= 1 %. Edges (C60 line, rows above ITO) are beam-sensitive (+17 %, +8 %): not used.
+- Caveat: ITO change is larger towards the glass side; charge in the glass may contribute. Do not attribute to charge in the ITO.
+- Open controls: beam blanked after bias; beam-only for ~330 s on a fresh spot; repeated bias; bias below V_FB; shorter bias.
