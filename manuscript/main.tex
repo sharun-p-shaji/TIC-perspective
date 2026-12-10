@@ -1,5 +1,6 @@
 % Perspective: time dependence of the transient ion current (TIC / BACE)
-% Build: `make` in the repository root (latexmk), or `latexmk -pdf main.tex` in this folder.
+% Build: `make` in the repository root (builds supplementary.tex, then main.tex).
+% References to the Supplementary Information (\ref{fig:sem-c447} -> S1) come from supplementary.aux via xr.
 % Writing convention: one sentence per line, so that git diffs and reviews stay readable.
 \documentclass[11pt,a4paper]{article}
 
@@ -15,9 +16,11 @@
 \usepackage[font=small,labelfont=bf]{caption}
 \usepackage{xcolor}
 \usepackage{lineno}
+\usepackage{xr-hyper}   % cross-references into supplementary.tex; must be loaded before hyperref
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 
 \graphicspath{{../figures/}}
+\externaldocument{supplementary}
 \linenumbers
 
 % ---------------------------------------------------------------- macros

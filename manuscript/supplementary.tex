@@ -1,0 +1,80 @@
+% Supplementary Information for the TIC time-dependence perspective.
+% Build: `make` in the repository root builds this file first, then main.tex.
+% main.tex refers to the labels here through the xr package (\externaldocument{supplementary}),
+% which reads supplementary.aux, so this file has to be compiled at least once before main.tex.
+% Writing convention: one sentence per line.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage[separate-uncertainty=true,per-mode=symbol]{siunitx}
+\usepackage[version=4]{mhchem}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\graphicspath{{../figures/}}
+
+% Supplementary numbering: Figure S1, Table S1, Eq. S1, Section S1
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thesection}{S\arabic{section}}
+
+\newcommand{\TBD}[1]{\textcolor{red}{[TBD: #1]}}
+\newcommand{\tpre}{t_\mathrm{pre}}
+\newcommand{\Vpre}{V_\mathrm{pre}}
+
+\title{\textbf{Supplementary Information}\\[4pt]
+\large Longer Is Not Safer: Slow Interfacial Charging Distorts Transient Ion Current Measurements of Mobile Ions in Perovskite Solar Cells}
+\author{Sharun Parayil Shaji, Fuxiang Ji and Wolfgang Tress}
+\date{Draft, \today}
+
+\begin{document}
+\maketitle
+
+\section{Cross-sectional SEM under bias}
+\label{sec:sem}
+
+\paragraph{Sample and measurement.}
+A focused-ion-beam cross-section of device C447 \TBD{stack, hole-transport layer} was imaged by scanning electron microscopy (secondary-electron contrast, \TBD{instrument, detector, beam energy and current, dwell time}) while the device was electrically connected \TBD{which contact was grounded to the stage}.
+The cross-section was imaged continuously for \SI{75}{\second} at \SI{0}{\volt} (beam-only baseline), for \SI{100}{\second} at $\Vpre = \SI{1.2}{\volt}$ and for \SI{155}{\second} after switching back to \SI{0}{\volt}, with one frame every \SI{0.233}{\second}, while the current was recorded.
+
+\paragraph{Image analysis.}
+The frames were aligned to the mean of the first 40 frames by phase correlation with sub-pixel peak fitting.
+The pixel size is \SI{10.8}{\nano\metre}, and the tilt correction makes rows correspond to true depth.
+To remove changes in beam current and detector gain, each image column was divided by the mean grey level of the glass substrate in the same column (about \SIrange{420}{530}{\nano\metre} below the perovskite/ITO interface, smoothed over $\pm 7$ neighbouring columns).
+Columns without glass under them were excluded, which leaves seven blocks of columns along the cut.
+In every column the perovskite/ITO step and the darkest row of the C$_{60}$ layer were located on the mean image of the \SI{30}{\second} before the bias, and depth profiles were taken relative to these two interfaces.
+Voids (pixels darker than 0.6 times the median of their row) were excluded.
+The contrast change is $\Delta S/S_0 = S(t)/S_0 - 1$, with $S_0$ the mean of the \SI{30}{\second} before the bias, computed for each block and then averaged over the blocks.
+Script: \texttt{sem\_analysis/depth\_profiles.py} \TBD{deposit with the data}.
+
+\paragraph{Observations.}
+During the bias the whole device darkens, most strongly in the ITO and the perovskite and less towards the C$_{60}$ contact and into the glass, as expected for voltage contrast with the ITO at positive bias (Figure~\ref{fig:sem-c447}a).
+The perovskite bulk follows the applied voltage promptly: its contrast changes from $-34$ to $-33\,\%$ over the \SI{100}{\second} bias and returns to $-3$ to $-4\,\%$ after it.
+The contact region instead evolves slowly.
+Within the ITO layer the contrast recovers from $-35$ to $-25\,\%$ during the bias, jumps to $+10\,\%$ when the bias is removed and keeps increasing to $+20\,\%$ over the following \SI{150}{\second}, while the current has already returned to its baseline (Figure~\ref{fig:sem-c447}).
+During the beam-only baseline the bulk and the ITO interior change by less than \SI{1}{\percent}, so the beam alone does not produce these changes on this time scale.
+The C$_{60}$ line and the perovskite rows directly above the ITO change by $+17$ and $+8\,\%$ under the beam alone and are not interpreted.
+The change in the ITO region is larger towards the glass, so charge in the insulating substrate may contribute; we therefore attribute it to the contact region rather than to the ITO itself.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.85\textwidth]{FigS1a_C447_SEM_depth_time_map.png}\\[2pt]
+  \includegraphics[width=\textwidth]{FigS1b_C447_SEM_depth_profiles.png}
+  \caption{\textbf{Cross-sectional SEM contrast of a device under bias.}
+  (a)~Contrast change $\Delta S/S_0$ versus depth from the perovskite/ITO step and time, averaged over seven blocks of columns along the cut; dashed lines mark the start and end of the \SI{1.2}{\volt} bias.
+  (b)~Left: glass-normalised grey level before the bias, showing the layer structure.
+  Middle and right: depth profiles of $\Delta S/S_0$ aligned to the perovskite/ITO step and to the C$_{60}$ line, for a beam-only interval before the bias (dotted), the first and last \SI{10}{\second} of the bias and three intervals after it.
+  Lines are the mean over the seven blocks and shaded bands their spread (standard deviation).
+  The grey band marks the glass rows used as reference, where $\Delta S/S_0 \approx 0$ by construction.}
+  \label{fig:sem-c447}
+\end{figure}
+
+\end{document}

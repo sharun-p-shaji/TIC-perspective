@@ -10,9 +10,13 @@ jobs:
       - name: Compile LaTeX
         uses: xu-cheng/latex-action@v3
         with:
-          root_file: main.tex
+          root_file: |
+            supplementary.tex
+            main.tex
           working_directory: manuscript
       - uses: actions/upload-artifact@v4
         with:
-          name: perspective.pdf
-          path: manuscript/main.pdf
+          name: perspective-pdfs
+          path: |
+            manuscript/main.pdf
+            manuscript/supplementary.pdf

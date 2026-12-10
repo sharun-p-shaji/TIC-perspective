@@ -15,6 +15,7 @@ So a long precondition reads out a trap-charged state and underestimates the tra
 ```
 manuscript/
   main.tex              preamble, title, \input of sections
+  supplementary.tex     Supplementary Information (Fig. S1: SEM cross-section under bias); main.tex refers to it via xr
   sections/             one file per section (00_abstract ... 08_methods)
 figures/
   fig1_transients_simulation.png              Fig. 1, Setfos simulations (transient_paper_figure.py)
@@ -30,7 +31,7 @@ notes/
 
 ## Build
 ```
-make            # latexmk -pdf, output: manuscript/main.pdf
+make            # builds manuscript/supplementary.pdf, then manuscript/main.pdf
 make clean
 ```
 Requires a TeX distribution with `latexmk`, `siunitx`, `mhchem`, `lineno`.
@@ -47,3 +48,10 @@ The repository was created locally. To put it on GitHub, create an empty private
 git remote add origin https://github.com/<your-user>/TIC-perspective.git
 git push -u origin main
 ```
+
+## Supplementary Information and cross-references
+`manuscript/supplementary.tex` is a separate document. `main.tex` loads `xr-hyper` and `\externaldocument{supplementary}`, so
+`Supplementary Figure~\ref{fig:sem-c447}` prints "S1". This needs `supplementary.aux`:
+- locally, `make` compiles the supplementary first;
+- on Overleaf, `latexmkrc` (repository root) compiles it automatically. If the reference shows "??", set
+  `supplementary.tex` as the main document once, compile, then switch back to `main.tex` and recompile.
