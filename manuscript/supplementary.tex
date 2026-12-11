@@ -16,6 +16,13 @@
 \usepackage[version=4]{mhchem}
 \usepackage[font=small,labelfont=bf]{caption}
 \usepackage{xcolor}
+\usepackage{authblk}    % author list with affiliations; wraps long author lists
+\renewcommand\Authfont{\normalsize}
+\renewcommand\Affilfont{\small}
+\renewcommand\Authsep{, }
+\renewcommand\Authand{ and }
+\renewcommand\Authands{ and }
+\setlength{\affilsep}{0.6em}
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 
 \graphicspath{{../figures/}}
@@ -32,7 +39,16 @@
 
 \title{\textbf{Supplementary Information}\\[4pt]
 \large Longer Is Not Safer: Slow Interfacial Charging Distorts Transient Ion Current Measurements of Mobile Ions in Perovskite Solar Cells}
-\author{Sharun Parayil Shaji, Miguel A Torre Cachafeiro, Fuxiang Ji, Tristan Sachsenweger and Wolfgang Tress}
+\author[1,2]{Sharun Parayil Shaji}
+\author[1]{Miguel A Torre Cachafeiro}
+\author[1]{Fuxiang Ji}
+\author[1,3]{Tristan Sachsenweger}
+\author[1,4,*]{Wolfgang Tress}
+\affil[1]{Institute of Computational Physics, ZHAW, Winterthur, Switzerland}
+\affil[2]{Department of Mathematical Modeling and Machine Learning, University of Zurich, Switzerland}
+\affil[3]{Department of Chemistry and Applied Biosciences, ETH Zürich, Zurich, Switzerland}
+\affil[4]{Physik-Institut, University of Zurich, Switzerland}
+\affil[*]{Corresponding author: \href{mailto:trew@zhaw.ch}{trew@zhaw.ch}}
 \date{Draft, \today}
 
 \begin{document}
