@@ -93,4 +93,31 @@ The change in the ITO region is larger towards the glass, so charge in the insul
   \label{fig:sem-c447}
 \end{figure}
 
+\section{Apparent activation energy versus precondition time}
+\label{sec:ea}
+
+\paragraph{Simulation.}
+The full TIC protocol ($\Vpre = \SI{1.2}{\volt}$, $\tpre$ from \SI{1}{\micro\second} to \SI{10}{\second}, then \SI{0}{\volt}) was simulated at 5, 15, 25, 32.5 and \SI{40}{\celsius} for the stack of the main text with mobile cations ($N = \SI{1e17}{\per\centi\metre\cubed}$).
+Ion transport is thermally activated with a single activation energy, $D = D_\infty \exp(-E_\mathrm{a}/k_\mathrm{B}T)$ with $E_\mathrm{a} = \SI{0.4}{\electronvolt}$ and $\mu = qD/k_\mathrm{B}T$, chosen such that $\mu = \SI{1e-8}{\centi\metre\squared\per\volt\per\second}$ at \SI{300}{\kelvin}.
+Three cases were compared: no interfacial traps, deep traps and shallow traps at the perovskite/C$_{60}$ interface (\SI{1e12}{\per\centi\metre\squared}, capture coefficient \SI{1e-17}{\centi\metre\cubed\per\second}, \SI{0.8}{} and \SI{0.2}{\electronvolt} below the conduction band).
+The transients were evaluated like the measurements, from \SI{64}{\micro\second} after the switch onwards: the initial current is the mean current over \SIrange{64}{330}{\micro\second}, the charge is integrated from \SI{64}{\micro\second} to \SI{100}{\milli\second}, and $t_{50}$ is the time at which the current has fallen to half of the initial current.
+At each $\tpre$ an apparent activation energy was obtained from an Arrhenius fit of the initial current, of the charge and of $1/t_{50}$ over the five temperatures.
+Points at which the initial current is not an extraction current at all temperatures are omitted for the initial current and $t_{50}$.
+Scripts: \texttt{ea\_vs\_tpre.py} and \texttt{ea\_si\_figure.py} \TBD{deposit with the data}.
+
+\paragraph{Observations.}
+Without traps the apparent activation energy of the initial current falls from \SI{0.67}{\electronvolt} at $\tpre = \SI{1}{\milli\second}$ to \SI{0.52}{\electronvolt} at \SI{100}{\milli\second} and \SI{0.41}{\electronvolt} at \SI{10}{\second} (Figure~\ref{fig:ea-tpre}a,b).
+The activation energy of the charge falls from \SI{0.40}{} to \SI{0.06}{\electronvolt}, and that of $t_{50}$ reaches the input value only for $\tpre$ of about \SI{0.1}{\second} or longer (Figure~\ref{fig:ea-tpre}c,d).
+Deep traps change these curves by at most a few tens of \si{\milli\electronvolt} at long $\tpre$; shallow traps add a maximum near $\tpre \approx \SI{10}{\milli\second}$ and make $t_{50}$ unusable at short $\tpre$.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{FigS2_Ea_vs_tpre_simulation.pdf}
+  \caption{\textbf{Apparent activation energy depends on the precondition time (simulation).}
+  (a)~Arrhenius plot of the initial ionic current without traps, normalised to \SI{25}{\celsius}, at $\tpre = \SI{1}{\milli\second}$, \SI{100}{\milli\second} and \SI{10}{\second}; lines are Arrhenius fits with the apparent activation energies given in the legend.
+  (b--d)~Apparent activation energy versus $\tpre$ from (b)~the initial current (\SIrange{64}{330}{\micro\second}), (c)~the charge collected between \SI{64}{\micro\second} and \SI{100}{\milli\second} and (d)~the current half-decay time $t_{50}$, without traps and with deep (\SI{0.8}{\electronvolt}) or shallow (\SI{0.2}{\electronvolt}) traps at the perovskite/C$_{60}$ interface.
+  The dotted line marks the activation energy of ion transport used as input (\SI{0.4}{\electronvolt}).}
+  \label{fig:ea-tpre}
+\end{figure}
+
 \end{document}

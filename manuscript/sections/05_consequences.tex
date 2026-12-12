@@ -20,8 +20,11 @@ A charge that depends on the window length, or a tail that grows with $\tpre$ lo
 
 \paragraph{Apparent activation energies depend on $\tpre$.}
 Temperature-dependent TIC is used to extract the activation energy of ion migration.
-Even for a single ionic species with a fixed activation energy of \SI{0.4}{\electronvolt}, our simulations give apparent activation energies of the initial current that fall from about \SI{0.67}{} to \SI{0.41}{\electronvolt} as $\tpre$ increases, because at short $\tpre$ both the number of displaced ions and their current scale with the mobility.
-The activation energy of the extracted charge falls from about \SI{0.4}{} to almost zero, because the saturated charge is nearly temperature-independent.
+A fixed precondition time, however, does not correspond to the same ionic state at every temperature: the ions relax faster in a warmer device, so at a given $\tpre$ they are closer to steady state at high than at low temperature, and an Arrhenius fit compares different states rather than only different mobilities.
+Even without any traps, and for a single ionic species with a fixed activation energy of \SI{0.4}{\electronvolt}, our simulations therefore give apparent activation energies of the initial current that fall from about \SI{0.67}{} to \SI{0.41}{\electronvolt} as $\tpre$ increases from \SI{1}{\milli\second} to \SI{10}{\second} (Supplementary Figure~\ref{fig:ea-tpre}).
+At short $\tpre$ both the number of displaced ions and the current they carry scale with the mobility, so the initial current varies more steeply with temperature than the mobility itself; at long $\tpre$ the displaced charge is set by electrostatics, and the initial current follows the ionic conductivity.
+For the same reason the activation energy of the extracted charge falls from about \SI{0.4}{\electronvolt} to almost zero, because the saturated charge is nearly temperature-independent.
+The ionic activation energy is recovered from the initial current or its decay time only when $\tpre$ exceeds the ionic relaxation time at the lowest temperature of the series.
 In the trap model, shallow traps add a contribution whose activation energy is the trap depth plus any capture barrier, not the ionic barrier.
 An activation energy measured at a single $\tpre$ can therefore be dominated by either process.
 
