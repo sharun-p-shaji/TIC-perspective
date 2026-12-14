@@ -1,30 +1,29 @@
 \section{Introduction}
 
-Perovskite solar cells stand on the threshold of commercialization, yet operational
-stability remains their defining bottleneck. Because interfacial ion accumulation drives
-degradation, accurately quantifying mobile ion densities is essential and transient ion
-current, or bias-assisted charge extraction (BACE), has become a standard tool for
-the job. Conventional protocols apply prolonged preconditioning biases to drive ion
-migration to completion before recording the current decay at 0~V, at the current
-goes to the baseline over hundreds of milliseconds. Yet this approach harbors a critical
-blind spot: concurrent electronic processes can distort the transient signal. Combining
-simulations and experiments, we show that interfacial charging and trap filling alter
-ionic relaxation dynamics, systematically underestimating both the transient ionic
-current and the resulting mobile ion density.
+% P1: ions matter for performance, and even more for stability
+Perovskite solar cells stand on the threshold of commercialization, yet operational stability remains their defining bottleneck.
+Mobile ions are central to both performance and stability.
+Their redistribution causes current--voltage hysteresis and screens the internal electric field, but it can also make the photovoltage more tolerant to energetic offsets at the transport-layer interfaces and contribute to the recovery of light-induced losses in the dark~\TBD{cite}.
+Their influence on stability is even greater: ions accumulate at the interfaces, screen the built-in field and drive degradation, and the mobile ion density increases as devices age~\TBD{cite}.
+The mobile ion density has therefore become a key figure of merit for device stability~\TBD{cite}.
 
-The role of mobile ions in perovskite solar cells is not one-sided.
-Ion redistribution can make the photovoltage more tolerant to energetic offsets at the transport-layer interfaces~\TBD{cite}, and ion and defect dynamics underlie the self-healing of light-induced losses in the dark~\TBD{cite}.
-At the same time, ion-induced field screening is a dominant contributor to efficiency loss during operational ageing, with the mobile ion density increasing as devices degrade~\TBD{cite}.
-Fast-hysteresis measurements that freeze the ions quantify the corresponding ionic efficiency loss~\TBD{cite}, and recent reviews summarise the chemical origins of ion migration and the strategies to control it~\TBD{cite}.
-All of these approaches need a reliable number for the mobile ion density, and TIC is the most direct way to obtain one~\TBD{cite}.
+% P2: TIC works well when done carefully
+Accurately quantifying mobile ion densities is therefore essential, and transient ion current (TIC), or bias-assisted charge extraction (BACE), has become a standard tool for the job~\TBD{cite}.
+The device is held at a precondition bias to drive ion migration, the bias is then switched to \SI{0}{\volt}, and the current is recorded as it returns to the baseline over hundreds of milliseconds.
+Conventional protocols use long precondition times to make sure that ion migration is complete.
+Done carefully, TIC gives a good estimate of the mobile ion density, and recent work has clarified how to convert the extracted charge into a density, including the limit set by the capacitance of the transport layers and the role of the ionic conductivity~\TBD{cite}.
 
-The interpretation of TIC has recently become more careful.
-The extracted charge is bounded by the capacitance of the transport layers, so that high ion densities cannot be resolved~\TBD{cite}, and the initial current and its decay are governed by the ionic conductivity rather than by the density alone~\TBD{cite}.
-Time- and frequency-domain techniques have been reconciled with drift-diffusion models~\TBD{cite}.
-These studies refine how the extracted charge is converted into an ion density.
-They do not question the premise on which the measurement rests: that once the ions have reached steady state under the precondition bias, the charge extracted at \SI{0}{\volt} is purely ionic and independent of how long the bias was applied.
+% P3: ...but only if the ions are the only contribution
+This conversion rests on one assumption: that the mobile ions are the only process contributing to the transient.
+This is not always the case.
+Electronic processes at the interfaces, such as the charging of interfacial states and the filling of traps, can evolve on the same millisecond-to-second time scales as the ions and couple to them.
+Interface engineering makes this question pressing.
+Passivation layers improve efficiency by reducing interfacial recombination, but they also change the interfacial charge and in some cases reduce device stability~\TBD{cite}.
+A measurement that cannot separate ionic from interfacial contributions cannot tell whether such a treatment has changed the ions or only the interface.
 
-In this Perspective we examine that premise directly by varying the precondition time $\tpre$ over six orders of magnitude.
+% P4: what we show and how the Perspective is organised
+Starting from measurements that do not follow the standard picture and using simulations to explain them, we show that slow interfacial charging alters the ionic relaxation dynamics, systematically underestimating both the transient ionic current and the resulting mobile ion density.
+Varying the precondition time $\tpre$ over six orders of magnitude turns this blind spot into a measurable signature: with ions alone the TIC signal rises and saturates, whereas with slow interfacial charging it peaks and then drops.
 We first recall the assumptions behind the standard analysis (Section~\ref{sec:standard}).
 We then present measurements on non-passivated and passivated devices in which the TIC signal depends non-monotonically on $\tpre$, an observation that the standard picture cannot explain (Section~\ref{sec:experiment}), and use drift-diffusion simulations to identify the processes that can cause it (Section~\ref{sec:simulation}).
 Finally, we discuss what this means for reported mobile ion densities (Section~\ref{sec:consequences}) and propose a measurement protocol that exploits, rather than hides, the time dependence (Section~\ref{sec:recommendations}).
