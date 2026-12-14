@@ -1,6 +1,18 @@
 \section*{Methods}
 \addcontentsline{toc}{section}{Methods}
 
+\paragraph{Devices.}
+\TBD{perovskite composition, stack and layer thicknesses, passivation treatment and where it is applied, active area, fabrication (F.~Ji); number of devices measured}.
+
+\paragraph{TIC measurements.}
+Measurements were performed in the dark \TBD{instrument, temperature, atmosphere}.
+For each prebias (\SIlist{0.2;0.4;0.8;1.0}{\volt}; 0.6, 1.2 and \SI{1.4}{\volt} on one device only, see SI) the device was held at $\Vpre$ for $\tpre$ between \SI{1}{\milli\second} and \SI{300}{\second} (39 values, logarithmically spaced) and then switched to \SI{0}{\volt}, where the current was recorded for \SI{\sim 80}{\second}.
+\TBD{order of the $\tpre$ sweep and rest time between points}.
+The precondition current was recorded throughout the \SI{300}{\second} prebias.
+Data processing: the first sample after the voltage step and overflow samples were discarded; for the extraction transients, three samples after each automatic change of the current range and samples below \SI{0.1}{\percent} of the active range were removed, isolated spikes were removed, and the remaining data were median-filtered in logarithmic time bins (25 per decade).
+Precondition currents were binned in logarithmic time only, and points below \SI{3e-11}{\ampere} were treated as noise floor.
+$\Iims$ is the mean current around \SI{1}{\milli\second} after the step, with its standard error.
+
 \paragraph{Drift-diffusion simulations.}
 Simulations were performed with the Setfos~6.0.7 kernel (Fluxim AG), driven from Python.
 Stack: ITO (\SI{150}{\nano\metre})/PTAA (\SI{30}{\nano\metre})/CsFAPb(I,Br)$_3$ (\SI{499}{\nano\metre})/C$_{60}$ (\SI{100}{\nano\metre})/BCP (\SI{8}{\nano\metre})/Cu, ohmic contacts with work functions \SI{5.0}{} and \SI{4.2}{\electronvolt}, built-in voltage \SI{0.8}{\volt} and flat-band voltage of the perovskite \SI{0.77}{\volt}.
@@ -13,18 +25,6 @@ Protocol, all in the dark: steady state at \SI{0}{\volt}, $\Vpre = \SI{1.2}{\vol
 The extracted charge was integrated from the switch until the ionic current had decayed (at least \SI{10}{\second}), with a check that the last decade contributes less than \SI{1}{\percent}; Figure~\ref{fig:simulation} uses the windows given in the caption.
 Charge per volume is $Q/d$ with $d = \SI{499}{\nano\metre}$ (\SI{1}{\milli\coulomb\per\centi\metre\cubed} corresponds to \SI{6.24e15}{\per\centi\metre\cubed}).
 \TBD{scripts and parameter files to be deposited}
-
-\paragraph{Devices.}
-\TBD{perovskite composition, stack and layer thicknesses, passivation treatment and where it is applied, active area, fabrication (F.~Ji); number of devices measured}.
-
-\paragraph{TIC measurements.}
-Measurements were performed in the dark \TBD{instrument, temperature, atmosphere}.
-For each prebias (\SIlist{0.2;0.4;0.8;1.0}{\volt}; 0.6, 1.2 and \SI{1.4}{\volt} on one device only, see SI) the device was held at $\Vpre$ for $\tpre$ between \SI{1}{\milli\second} and \SI{300}{\second} (39 values, logarithmically spaced) and then switched to \SI{0}{\volt}, where the current was recorded for \SI{\sim 80}{\second}.
-\TBD{order of the $\tpre$ sweep and rest time between points}.
-The precondition current was recorded throughout the \SI{300}{\second} prebias.
-Data processing: the first sample after the voltage step and overflow samples were discarded; for the extraction transients, three samples after each automatic change of the current range and samples below \SI{0.1}{\percent} of the active range were removed, isolated spikes were removed, and the remaining data were median-filtered in logarithmic time bins (25 per decade).
-Precondition currents were binned in logarithmic time only, and points below \SI{3e-11}{\ampere} were treated as noise floor.
-$\Iims$ is the mean current around \SI{1}{\milli\second} after the step, with its standard error.
 
 \section*{Acknowledgements}
 \TBD{funding}

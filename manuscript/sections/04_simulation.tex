@@ -1,7 +1,7 @@
 \section{What drift-diffusion simulations predict}
 \label{sec:simulation}
 
-To see which processes can make TIC depend on $\tpre$, we simulated the full protocol (steady state at \SI{0}{\volt}, $\Vpre = \SI{1.2}{\volt}$ for $\tpre$ between \SI{1}{\micro\second} and \SI{10}{\second}, then \SI{0}{\volt}) for a p-i-n stack (ITO/\allowbreak PTAA/\allowbreak CsFAPb(I,Br)$_3$/\allowbreak C$_{60}$/\allowbreak BCP/\allowbreak Cu) with one mobile ionic species and an equal density of immobile counter-charge (Methods).
+To identify which processes can produce these signatures, we simulated the full protocol (steady state at \SI{0}{\volt}, $\Vpre = \SI{1.2}{\volt}$ for $\tpre$ between \SI{1}{\micro\second} and \SI{10}{\second}, then \SI{0}{\volt}) for a p-i-n stack (ITO/\allowbreak PTAA/\allowbreak CsFAPb(I,Br)$_3$/\allowbreak C$_{60}$/\allowbreak BCP/\allowbreak Cu) with one mobile ionic species and an equal density of immobile counter-charge (Methods).
 Figure~\ref{fig:simulation} summarises the main result.
 
 \paragraph{Mobile ions alone give a monotonic rise.}
@@ -13,7 +13,8 @@ A second, slower ionic species adds a second step to the rise rather than a drop
 The rise time scales approximately as $1/(\muion \Nion^{0.64})$, between the dielectric relaxation time of Eq.~\eqref{eq:tau} and the charging time of the ionic double layers.
 
 \paragraph{Slow interfacial charging turns the rise into a peak and a drop.}
-As a minimal model of a slow interfacial charge store, we add electron and hole traps at the perovskite/C$_{60}$ interface (\SI{1e12}{\per\centi\metre\squared}, capture coefficient \SI{1e-17}{\centi\metre\cubed\per\second}) changes the picture qualitatively (Figure~\ref{fig:simulation}b--d).
+As a minimal model of a slow interfacial charge store, we add electron and hole traps at the perovskite/C$_{60}$ interface (\SI{1e12}{\per\centi\metre\squared}, capture coefficient \SI{1e-17}{\centi\metre\cubed\per\second}).
+This changes the picture qualitatively (Figure~\ref{fig:simulation}b--d).
 The initial ionic current and the charge extracted within \SI{100}{\milli\second} now peak at $\tpre \approx \SI{0.1}{\second}$ and then fall (Figure~\ref{fig:simulation}f,g).
 For deep traps (\SI{0.8}{\electronvolt} below the perovskite conduction band) the charge within the window drops from \SI{1.68}{} to \SI{0.79}{\milli\coulomb\per\centi\metre\cubed} between $\tpre = \SI{0.1}{\second}$ and \SI{10}{\second}, i.e.\ \SI{42}{\percent} below the trap-free value of \SI{1.35}{\milli\coulomb\per\centi\metre\cubed}.
 The same traps placed at the PTAA interface have no effect, and traps without mobile ions give only a small monotonic decrease and no peak.
@@ -28,13 +29,14 @@ Only once the field is screened does the electron density near the interface bec
 The ions follow this negative sheet and accumulate further ($+22$ to \SI{+72}{\nano\coulomb\per\centi\metre\squared} within \SI{100}{\nano\metre} of the interface), forming an interfacial dipole while the bulk field stays screened.
 The field just inside the perovskite at the C$_{60}$ interface reverses (from \SI{-16}{} to \SI{+27}{\kilo\volt\per\centi\metre}) and part of the applied voltage moves from the C$_{60}$ layer into the perovskite interface region.
 Injection across this interface falls, so less electronic charge is stored in the device and less ionic charge is driven back at \SI{0}{\volt}.
-The same process leaves a fingerprint during the precondition itself: the precondition current $\Jpre$ rises as the ions screen the field, peaks near \SI{0.1}{\second} and then decays (Figure~\ref{fig:simulation}e), and a true steady state is reached only after $\sim$\SI{300}{\second}, compared with $\sim$\SI{1}{\second} for ions alone.
+The same process leaves a fingerprint during the precondition itself: the precondition current $\Jpre$ rises as the ions screen the field, peaks near \SI{0.1}{\second} and then decays (Figure~\ref{fig:simulation}e), as the precondition current of the non-passivated device does (Figure~\ref{fig:exp-prebias}a), and a true steady state is reached only after $\sim$\SI{300}{\second}, compared with $\sim$\SI{1}{\second} for ions alone.
 In a TIC experiment the slow drop of $Q$ is thus the ionic response to slow interfacial electronic charging, and an apparently slow ``ionic'' component can be set by the trap charging rate rather than by the ion mobility.
 
 \paragraph{Shallow traps move charge to late times.}
 The trap depth decides where the charge goes (Figure~\ref{fig:simulation}b--d,h).
 Deep traps (\SI{0.8}{\electronvolt}) hold the captured electrons for much longer than the extraction, so the charge is simply missing.
 Traps at \SIrange{0.2}{0.3}{\electronvolt} release them during extraction, producing a shoulder (\SI{0.2}{\electronvolt}) or a slow tail extending to $\sim$\SI{100}{\second} (\SI{0.3}{\electronvolt}) whose amplitude grows with $\tpre$.
+This is the signature seen in the non-passivated device at \SI{0.8}{} and \SI{1.0}{\volt} (Figure~\ref{fig:exp-transients}c,d).
 Within a fixed \SI{100}{\milli\second} window these devices still show a peak and a drop (Figure~\ref{fig:simulation}g), although the total extracted charge keeps rising (Figure~\ref{fig:simulation}h).
 Traps that are already occupied in equilibrium (close to the valence band) or that are so shallow that they empty within milliseconds do not produce a drop.
 Only levels that are empty at equilibrium and slow to empty during extraction---about \SIrange{0.3}{0.8}{\electronvolt} below the conduction band in our model---distort the measurement in this way.
@@ -43,7 +45,7 @@ Only levels that are empty at equilibrium and slow to empty during extraction---
 Interfacial traps are the simplest way to put a slow charge store into a drift-diffusion model, but the simulations do not show that traps are the cause.
 What they do show is a set of conditions that any explanation has to meet.
 (i)~The process must be slower than the ionic screening of the bulk field; if it is as fast as the ions, the peak disappears.
-(ii)~It must be switched on by the ions accumulated at the interface, so that it appears only above flat band; below flat band we find no loss even after \SI{600}{\second}, with ten-fold more traps or hundred-fold faster capture.
+(ii)~It must be switched on by the ions accumulated at the interface, so that it appears only above flat band; below flat band we find no loss even after \SI{600}{\second}, with ten-fold more traps or hundred-fold faster capture, consistent with the monotonic behaviour measured at \SI{0.2}{} and \SI{0.4}{\volt}.
 (iii)~It must store charge that is not returned during the extraction (or is returned only slowly, which gives the tail).
 (iv)~It must act on injection across the interface, so that the precondition current collapses.
 Other processes could meet these conditions.
@@ -52,6 +54,11 @@ Mobility alone is not enough: in simulations in which ions can drift freely into
 A self-assembled monolayer or another interlayer whose dipole reorients slowly under bias~\TBD{cite} would change how the applied voltage divides across the interface and could likewise reduce injection; this is not included in our model.
 Electrochemical reactions at the contacts~\TBD{cite} are a further possibility.
 We therefore use ``slow interfacial charging'' for the observed phenomenon and ``traps'' only for the model that reproduces it.
+
+\paragraph{Comparison with the measurements.}
+The model reproduces the measured signatures qualitatively, and the passivated device behaves like the ion-only simulation (Figure~\ref{fig:simulation}a).
+The measured effects are, however, larger than the simulated ones: the early current falls by about tenfold rather than twofold, and the precondition current by ten- to fiftyfold rather than twofold.
+The trap parameters in the model were chosen rather than fitted, and a quantitative fit, including the transport-layer capacitance limit~\TBD{cite} and the real device geometry, is still to be done.
 
 \begin{figure}[p]
   \centering

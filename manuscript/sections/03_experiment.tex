@@ -1,33 +1,35 @@
 \section{Experimental signatures}
 \label{sec:experiment}
 
-The simulations make three predictions that can be tested without any fitting.
-If slow interfacial charging distorts TIC, (i) the early extraction current should go through a maximum as a function of $\tpre$, (ii) the precondition current should decay on the same time scale, and (iii) both effects should disappear when the responsible interface is passivated.
-We tested these predictions on two p-i-n devices with a C$_{60}$ electron-transport layer, one non-passivated and one passivated with \TBD{Need to ask Fuxiang}, measured in the dark at prebias voltages from \SI{0.2}{} to \SI{1.0}{\volt} and 39 precondition times from \SI{1}{\milli\second} to \SI{300}{\second} (Methods).
+If mobile ions were the only process at work (Section~\ref{sec:standard}), a longer precondition could only increase the extraction signal until it saturates, and the current during the precondition would settle once the ions have screened the bulk field.
+The starting point of this work was a set of measurements that does not follow this picture.
+We measured two p-i-n devices with a C$_{60}$ electron-transport layer, one non-passivated and one passivated with \TBD{Need to ask Fuxiang}, in the dark at prebias voltages from \SI{0.2}{} to \SI{1.0}{\volt} and 39 precondition times from \SI{1}{\milli\second} to \SI{300}{\second} (Methods).
 
 \paragraph{Precondition current.}
 In the non-passivated device the current during the prebias at \SI{0.8}{} and \SI{1.0}{\volt} stays high for the first $\sim$\SI{0.3}{\second} and then collapses, by a factor of about 10 at \SI{1.0}{\volt} and about 50 at \SI{0.8}{\volt}, before levelling off after $\sim$\SI{10}{\second} (Figure~\ref{fig:exp-prebias}a).
 At \SI{0.2}{} and \SI{0.4}{\volt} the current decays smoothly with no such step.
 In the passivated device the forward current at \SI{0.8}{} and \SI{1.0}{\volt} is one to two orders of magnitude lower and changes little with time; at \SI{1.0}{\volt} it even increases slightly (Figure~\ref{fig:exp-prebias}b).
-The collapse of the forward current in the non-passivated device is the behaviour predicted for slow interfacial charging, which reduces injection across the perovskite/C$_{60}$ interface after the bulk field has been screened (Figure~\ref{fig:simulation}e).
+Such a collapse after the bulk field has been screened is not expected from mobile ions alone; it indicates that injection across one of the interfaces is reduced over time.
 
 \paragraph{Extraction current versus precondition time.}
-The extraction current at \SI{1}{\milli\second} after the switch, $\Iims$, shows the non-monotonic dependence on $\tpre$ that mobile ions alone cannot produce (Figure~\ref{fig:exp-prebias}c).
+The extraction current at \SI{1}{\milli\second} after the switch, $\Iims$, does not saturate but goes through a maximum as a function of $\tpre$ (Figure~\ref{fig:exp-prebias}c).
 For the non-passivated device at \SI{1.0}{\volt} it rises from about \SI{2}{} to \SI{23}{\micro\ampere} up to $\tpre \approx \SI{50}{\milli\second}$ and then falls back to \SI{1.5}{\micro\ampere} at \SI{300}{\second}; at \SI{0.8}{\volt} the peak is at $\tpre \approx \SI{0.1}{\second}$ and the current falls from \SI{13}{} to \SI{1.3}{\micro\ampere}.
 The decrease sets in on the same time scale as the collapse of the precondition current.
 After the full \SI{300}{\second} precondition of the conventional protocol, the early current is about 15 times lower (at \SI{1.0}{\volt}) than at its maximum.
-At \SI{0.2}{} and \SI{0.4}{\volt}, presumably below the flat-band condition \TBD{measure $\Vfb$ of these devices}, $\Iims$ increases weakly and monotonically, again as in the simulations, where neither trap type produces a drop below flat band because the cations do not accumulate at the C$_{60}$ interface.
+At \SI{0.2}{} and \SI{0.4}{\volt}, presumably below the flat-band condition \TBD{measure $\Vfb$ of these devices}, $\Iims$ increases weakly and monotonically.
 In the passivated device $\Iims$ is nearly independent of $\tpre$ at all biases (Figure~\ref{fig:exp-prebias}d).
 
 \paragraph{Shape of the transients.}
 The full extraction transients (Figure~\ref{fig:exp-transients}) show where the charge goes.
 In the non-passivated device at \SI{0.8}{} and \SI{1.0}{\volt}, the early part of the transient (below $\sim$\SI{5}{\milli\second}) decreases for long $\tpre$, while a slow tail between \SI{10}{\milli\second} and \SI{100}{\second} grows continuously with $\tpre$, so that the curves cross near \SI{10}{\milli\second} (Figure~\ref{fig:exp-transients}c,d).
-The simulations give the same signature for intermediate-depth traps (Figure~\ref{fig:simulation}c), and it is expected for any interfacial charge store that releases its charge slowly: charge is shifted from the early ionic plateau into a slow tail, and a window that ends at \SI{100}{\milli\second} misses it.
-The passivated device instead shows an ordered family of transients in which the tail grows smoothly with $\tpre$ and the early current barely changes (Figure~\ref{fig:exp-transients}e--h), closer to the ion-only case of Figure~\ref{fig:simulation}a.
+The charge is therefore not simply missing: part of it is shifted from the early ionic plateau into a slow tail, which a window ending at \SI{100}{\milli\second} misses.
+The passivated device instead shows an ordered family of transients in which the tail grows smoothly with $\tpre$ and the early current barely changes (Figure~\ref{fig:exp-transients}e--h), as expected for mobile ions alone.
 
-The qualitative agreement is good, but the measured effects are larger than in the simulations: the early current falls by about tenfold rather than twofold, and the precondition current by ten- to fiftyfold rather than twofold.
-The trap parameters in the model were chosen rather than fitted, and a quantitative fit, including the transport-layer capacitance limit~\TBD{cite} and the real device geometry, is still to be done.
 We also observed a peak of the initial extraction current near $\tpre = \SI{0.1}{\second}$ in an independent set of reference devices measured between \SIrange{5}{40}{\celsius} \TBD{decide whether to include this data set (Activation\_energy measurements) as SI}.
+
+Taken together, the measurements show a maximum of the early extraction current as a function of $\tpre$, a precondition current that collapses on the same time scale, and charge that moves into a slow tail, all at forward biases of \SI{0.8}{} and \SI{1.0}{\volt} and all absent after passivation.
+None of these features follows from mobile ions alone.
+In the next section we use drift-diffusion simulations to find out what they require.
 
 \begin{figure}[p]
   \centering
